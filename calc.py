@@ -28,9 +28,10 @@ def show_history():
         return
 
     print("\n--- Calculation History ---")
-    for item in history:
-        print(item)
+    print(f"Total calculations: {len(history)}")
 
+    for index, item in enumerate(history, start=1):
+        print(f"{index}. {item}")
 
 def main():
     print("==============================")
