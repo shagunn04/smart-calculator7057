@@ -17,7 +17,7 @@ def calculate(num1, operator, num2):
             raise ValueError("Division by zero is not allowed.")
         return num1 / num2
     elif operator == "%":
-        return num1 % num2
+        return num1 % num2 # Preserve remainder calculation in history
     else:
         raise ValueError("Invalid operator!")
 
@@ -28,9 +28,10 @@ def show_history():
         return
 
     print("\n--- Calculation History ---")
-    for item in history:
-        print(item)
+    print(f"Total calculations: {len(history)}")
 
+    for index, item in enumerate(history, start=1):
+        print(f"{index}. {item}")
 
 def main():
     print("==============================")
